@@ -3,13 +3,13 @@
     "instantiation": "true",
     "version": "1.0.0.0",
     "from": "system",
-    "name": "Cubicon TPU-HS @Cubicon xCeler-GX400 0.4 nozzle",
+    "name": "Cubicon TPU @Cubicon xCeler-GX400 0.4 nozzle",
     "compatible_printers": [
         "Cubicon xCeler-GX400 0.4 nozzle"
     ],
-    "inherits": "Cubicon TPU-HS @base",
+    "inherits": "Cubicon TPU @base",
     "filament_settings_id": [
-        "Cubicon TPU-HS @Cubicon xCeler-GX400 0.4 nozzle"
+        "Cubicon TPU @Cubicon xCeler-GX400 0.4 nozzle"
     ],
     "chamber_temperature": [
         "0"

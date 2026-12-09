@@ -12,7 +12,7 @@
     "default_filament_colour": "",
     "filament_id": "P510cff0",
     "filament_settings_id": [
-        "Cubicon TPU-HS @base"
+        "Cubicon TPU @base"
     ],
     "filament_type": [
         "TPU"
@@ -22,7 +22,7 @@
     ],
     "inherits": "fdm_filament_tpu",
     "is_custom_defined": "0",
-    "name": "Cubicon TPU-HS @base",
+    "name": "Cubicon TPU @base",
     "hot_plate_temp": [
         "55"
     ],
@@ -94,5 +94,8 @@
     ],
     "complete_print_exhaust_fan_speed": [
         "100"
+    ],
+    "filament_initial_layer_line_width": [
+        "0.5"
     ]
 }

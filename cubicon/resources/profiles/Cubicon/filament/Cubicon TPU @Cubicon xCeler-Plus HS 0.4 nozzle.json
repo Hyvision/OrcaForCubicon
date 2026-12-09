@@ -5,9 +5,9 @@
     "compatible_printers": [
         "Cubicon xCeler-Plus HS 0.4 nozzle"
     ],
-    "inherits": "Cubicon TPU-HS @base",
-    "name": "Cubicon TPU-HS @Cubicon xCeler-Plus HS 0.4 nozzle",
+    "inherits": "Cubicon TPU @base",
+    "name": "Cubicon TPU @Cubicon xCeler-Plus HS 0.4 nozzle",
     "filament_settings_id": [
-        "Cubicon TPU-HS @Cubicon xCeler-Plus HS 0.4 nozzle"
+        "Cubicon TPU @Cubicon xCeler-Plus HS 0.4 nozzle"
     ]
 }
