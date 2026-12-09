@@ -14,5 +14,3 @@
 # Lines starting with '#' and blank lines are ignored.
 
 Cubicon Rainbow PLA HS
-Cubicon TPU-HS
-fdm_filament_tpu

@@ -1,6 +1,6 @@
 {
     "name": "Cubicon",
-    "version": "02.03.17.00",
+    "version": "02.03.18.00",
     "force_update": "0",
     "description": "Cubicon configurations",
     "machine_model_list": [
@@ -47,20 +47,40 @@
             "sub_path": "process/cubicon default @Cubicon xCeler-I 0.4 nozzle.json"
         },
         {
+            "name": "cubicon TPU @Cubicon xCeler-I 0.4 nozzle",
+            "sub_path": "process/cubicon TPU @Cubicon xCeler-I 0.4 nozzle.json"
+        },
+        {
             "name": "cubicon default @Cubicon xCeler-Plus 0.4 nozzle",
             "sub_path": "process/cubicon default @Cubicon xCeler-Plus 0.4 nozzle.json"
+        },
+        {
+            "name": "cubicon TPU @Cubicon xCeler-Plus 0.4 nozzle",
+            "sub_path": "process/cubicon TPU @Cubicon xCeler-Plus 0.4 nozzle.json"
         },
         {
             "name": "cubicon default @Cubicon xCeler-Plus HS 0.4 nozzle",
             "sub_path": "process/cubicon default @Cubicon xCeler-Plus HS 0.4 nozzle.json"
         },
         {
+            "name": "cubicon TPU @Cubicon xCeler-Plus HS 0.4 nozzle",
+            "sub_path": "process/cubicon TPU @Cubicon xCeler-Plus HS 0.4 nozzle.json"
+        },
+        {
             "name": "cubicon default @Cubicon xCeler-GX400 0.4 nozzle",
             "sub_path": "process/cubicon default @Cubicon xCeler-GX400 0.4 nozzle.json"
         },
         {
+            "name": "cubicon TPU @Cubicon xCeler-GX400 0.4 nozzle",
+            "sub_path": "process/cubicon TPU @Cubicon xCeler-GX400 0.4 nozzle.json"
+        },
+        {
             "name": "cubicon default @Cubicon xCeler-Mini 0.4 nozzle",
             "sub_path": "process/cubicon default @Cubicon xCeler-Mini 0.4 nozzle.json"
+        },
+        {
+            "name": "cubicon TPU @Cubicon xCeler-Mini 0.4 nozzle",
+            "sub_path": "process/cubicon TPU @Cubicon xCeler-Mini 0.4 nozzle.json"
         }
     ],
     "filament_list": [
@@ -347,6 +367,10 @@
         {
             "name": "Cubicon PA-CF @Cubicon xCeler-GX400 0.4 nozzle",
             "sub_path": "filament/Cubicon PA-CF @Cubicon xCeler-GX400 0.4 nozzle.json"
+        },
+        {
+            "name": "Cubicon TPU-HS @Cubicon xCeler-GX400 0.4 nozzle",
+            "sub_path": "filament/Cubicon TPU-HS @Cubicon xCeler-GX400 0.4 nozzle.json"
         }
     ],
     "machine_list": [
